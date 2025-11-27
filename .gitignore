@@ -1,0 +1,417 @@
+
+.gitignore
+chương1.py
+bài1.py
+chương2.py
+bài1.py
+bài2.py
+bài3.py
+bài4.py
+chương3.py
+bài1.py
+bài2.py
+bài3.3.py
+chương4.py
+bài1.py
+bài2.py
+chương5.py
+bài1.py
+bài2.py
+chương6.py
+bài1.py
+chương7.py
+bài1.py
+bài2.py
+bài3.py
+chương8.py
+bài1.py
+bài2.py
+bài3.py
+chương9.py
+bài1.py
+bài2.py
+bài3.py
+bài4.py
+‎chương1.py/bài1.py‎
+x = 43
+x = x + 1
+print(x)
+‎chương2.py/bài1.py‎
++ 1
+Số dòng đã thay đổi: 1 dòng bổ sung và 0 dòng xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1 @@
+print ("hello word! Tôi là Đạt")
+‎chương2.py/bài2.py‎
++ 6
+Số dòng đã thay đổi: 6 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,6 @@
+hours = float(input("enter hours: "))
+rate = float(input("enter rate: "))
+pay = hours * rate
+print("enter hours:", hours)
+print("enter rate:", rate)
+print("pay:", pay)
+‎chương2.py/bài3.py‎
++ 6
+Số dòng đã thay đổi: 6 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,6 @@
+width = 17
+heigth =12.0
+print("1. width//2 = ", width//2, type(width//2))
+print("2. width/2 = ", width/2, type(width/2))
+print("3. heigth/3 = ", heigth/3, type(heigth/3))
+print("4. 1+2*5 = ", 1+2*5, type(1+2*5))
+‎chương2.py/bài4.py‎
++ 3
+Số dòng đã thay đổi: 3 dòng bổ sung và 0 dòng xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,3 @@
+C = float(input("Nhập độ C : "))
+F = 1.8 * C + 32
+print(F"Độ F = {round(F,2)}")
+‎chương3.py/bài1.py‎
++ 8
+Số dòng đã thay đổi: 8 dòng bổ sung và 0 dòng xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,8 @@
+Hours = float(input("Enter Hours: "))
+Rate = float(input("Enter Rate: "))
+print("Enter Hours: ", Hours)
+print("Enter Rate: ", Rate)
+if Hours > 40:
+    print("Pay: ", (Hours - 40) * 1.5 * Rate + 40 * Rate )
+else:
+    print("pay: ", Hours * Rate)
+‎chương3.py/bài2.py‎
++ 12
+Số dòng đã thay đổi: 12 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,12 @@
+try:
+ Hours = float(input("Enter Hours: "))
+ Rate = float(input("Enter Rate: "))
+except:
+ print("Error, please enter numeric input")
+if Hours > 40:
+   pay = 40 * Rate + ( Hours - 40 ) * Rate * 1.5
+else:
+   pay = Hours * Rate
+print("Enter Hours: ", Hours)
+print("Enter Rate: ", Rate)
+print("pay: ", pay)
+‎chương3.py/bài3.3.py‎
++ 22
+Số dòng đã thay đổi: 22 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,22 @@
+score = input("Enter score: ")
+try:
+    score = float(score)
+except:
+    print("Bad score")
+if score < 0.0:
+    print("Bad score")
+elif score > 1.0:
+    print("Bad score")
+elif score >= 0.9:
+    print("A")
+elif score >= 0.8:
+    print("B")
+elif score >= 0.7:
+    print("C")
+elif score >= 0.6:
+    print("D")
+else:
+    print("F")
+‎chương4.py/bài1.py‎
++ 11
+Số dòng đã thay đổi: 11 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,11 @@
+def computepay(hours, rate):
+    if hours > 40:
+        overtime = hours - 40
+        pay = 40 * rate + overtime * rate * 1.5
+    else:
+        pay = hours * rate
+    return pay
+h = float(input("Enter Hours: "))
+r = float(input("Enter Rate: "))
+p = computepay(h, r)
+print("Pay:", p)
+‎chương4.py/bài2.py‎
++ 21
+Số dòng đã thay đổi: 21 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,21 @@
+def computegrade(score):
+    if score < 0.0 :
+      return "bad score"
+    elif score > 1.0 :
+      return "bad score"
+    elif score >= 0.9 :
+      return "A"
+    elif score >= 0.8 :
+      return "B"
+    elif score >= 0.7 :
+      return "C"
+    elif score >= 0.6 :
+      return "D"
+    else:
+      return "F"
+try:
+ inp_score = float(input("Enter score: "))
+ grade = computegrade(inp_score)
+ print(grade)
+except:
+ print("bad score")
+‎chương5.py/bài1.py‎
++ 16
+Số dòng đã thay đổi: 16 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,16 @@
+s = 0
+sl = 0
+while True:
+    value = input("Enter a number: ")
+    if value == "done":
+        break
+    try:
+        number = float(value)
+    except:
+        print("Invalid input")
+        continue
+    s += number
+    sl += 1
+if sl > 0:
+    average = s / sl
+    print(s, sl, average)
+‎chương5.py/bài2.py‎
+largest = None
+smallest = None
+while True:
+    s = input("Enter a number: ")
+    if s == "done":
+        break
+    try:
+        num = float(s)
+    except:
+        print("Invalid input")
+        continue
+    if largest is None or num > largest:
+        largest = num
+    if smallest is None or num < smallest:
+        smallest = num
+print("Maximum is", largest)
+print("Minimum is", smallest)
+‎chương6.py/bài1.py‎
+str = 'X-DSPAM-Confidence:0.8475•'
+pos = str.find(': ')
+number_str = str[pos + 1:]
+number = float (number_str)
+print (number)
+‎chương7.py/bài1.py‎
++ 7
+Số dòng đã thay đổi: 7 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,7 @@
+name = input ("Enter a file name: ")
+try:
+    fhand = open (name)
+    for line in fhand:
+        print(line. upper ().rstrip())
+except:
+    print("File cannot be opened:" , name)
+‎chương7.py/bài2.py‎
++ 20
+Số dòng đã thay đổi: 20 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,20 @@
+fname = input("Enter the file name: ")
+try:
+    fhand = open (fname)
+except:
+    print("File cannot be opened:", fname)
+    quit()
+count = 0
+total = 0.0
+for line in fhand:
+    if not line.startswith("X-DSPAM-Confidence:"):
+        continue
+    colon_pos = line.find(":")
+    value = float(line(colon_pos+1).zstrip())
+    total += valua
+    count += 1
+if count > 0:
+    avg = total / count
+    print("Average spam confidence:", avg)
+else:
+    print("No 'X-DSPAM-Confidence' lines found.")
+‎chương7.py/bài3.py‎
++ 14
+Số dòng đã thay đổi: 14 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,14 @@
+fname = input("Enter the file name: ")
+if fname == "na na boo boo":
+    print ("NA NA BOOBOO TO YOU = You have been punk'd!")
+    quit ()
+try:
+    fhand = open(fname)
+except:
+    print ("File cannot be opened:", fname)
+    quit()
+count = 0
+for line in fhand:
+    if line. startswith("Subject:"):
+        count += 1
+print("There were", count, "subject lines in", name)
+‎chương8.py/bài1.py‎
++ 14
+Số dòng đã thay đổi: 14 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,14 @@
+fname = input("Enter file: ")
+try:
+    fhand = open(fname)
+except:
+    print("File cannot be opened:", fname)
+words = []
+for line in fhand:
+    line = line.rstrip()
+    pieces = line.split()
+    for word in pieces:
+        if word not in words:
+            words.append(word)
+words.sort()
+print(words)
+‎chương8.py/bài2.py‎
++ 14
+Số dòng đã thay đổi: 14 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,14 @@
+fname = input("Enter a file name: ")
+try:
+    fhand = open(fname)
+except:
+    print("File cannot be opened:", fname)
+    quit()
+count = 0
+for line in fhand :
+    line = line.rstrip()
+    if line.startswith("From "):
+        words = line.split()
+        print(words[1])
+        count += 1
+print("There were", count, "lines in the file with From as the first word")
+‎chương8.py/bài3.py‎
++ 16
+Số dòng đã thay đổi: 16 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,16 @@
+numbers = []
+while True:
+    value = input("Enter a number: ")
+    if value == "done":
+        break
+    try:
+        number = float(value)
+    except:
+        print("Invalid input")
+        continue
+    numbers.append(number)
+if len(numbers) > 0:
+    print("Maximum:", max(numbers))
+    print("Minimum:", min(numbers))
+else:
+    print("No numbers were entered.")
+‎chương9.py/bài1.py‎
++ 15
+Số dòng đã thay đổi: 15 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,15 @@
+fname = input("Enter a file name: ")
+try:
+    fhand = open(fname)
+except:
+    print("File cannot be opened:", fname)
+    quit()
+days = {}
+for line in fhand:
+    line = line.rstrip()
+    if line.startswith("From "):
+        words = line.split()
+        if len(words) > 2:
+            day = words[2]
+            days[day] = days.get(day, 0) + 1
+print(days)
+‎chương9.py/bài2.py‎
++ 15
+Số dòng đã thay đổi: 15 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,15 @@
+fname = input("Enter file name: ")
+try:
+    fhand = open(fname)
+except:
+    print("File cannot be opened:", fname)
+    quit()
+counts = {}
+for line in fhand:
+    line = line.rstrip()
+    if line.startswith("From "):
+        words = line.split()
+        if len(words) > 1:
+            email = words[1]
+            counts[email] = counts.get(email, 0) + 1
+print(counts)
+‎chương9.py/bài3.py‎
++ 21
+Số dòng đã thay đổi: 21 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,21 @@
+fname = input("Enter file name: ")
+try:
+    fhand = open(fname)
+except:
+    print("File cannot be opened:", fname)
+    quit()
+counts = {}
+for line in fhand:
+    line = line.rstrip()
+    if line.startswith("From "):
+        words = line.split()
+        if len(words) > 1:
+            email = words[1]
+            counts[email] = counts.get(email, 0) + 1
+max_email = None
+max_count = 0
+for email, count in counts.items():
+    if count > max_count:
+        max_count = count
+        max_email = email
+print(max_email, max_count)
+‎chương9.py/bài4.py‎
++ 16
+Số dòng đã thay đổi: 16 dòng được thêm vào và 0 dòng bị xóa
+Số dòng tệp gốc	Số dòng khác biệt	Thay đổi dòng khác biệt
+@@ -0,0 +1,16 @@
+fname = input("Enter a file name: ")
+try:
+    fhand = open(fname)
+except:
+    print("File cannot be opened:", fname)
+    quit()
+domains = {}
+for line in fhand:
+    line = line.rstrip()
+    if line.startswith("From "):
+        words = line.split()
+        if len(words) > 1:
+            email = words[1]
+            domain = email.split('@')[-1]
+            domains[domain] = domains.get(domain, 0) + 1
+print(domains)
